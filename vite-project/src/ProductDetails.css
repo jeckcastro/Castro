@@ -1,0 +1,39 @@
+.product-details {
+    margin-bottom: 1rem;
+}
+.product-details h3 {
+    margin-bottom: 1rem;
+    text-align: center;
+}
+
+.form-group {
+    margin-bottom: 1rem;
+}
+.form-group label {
+    display: block;
+    margin-bottom: 0.5rem;
+}
+.form-group input {
+    width: 100%;
+    padding: 0.5rem;
+    border: 1px solid #000;
+}
+.button-group {
+    display: flex;
+    gap: 1rem;
+    margin-top: 1rem;
+}
+.calculate-btn {
+    flex: 1;
+    padding: 0.5rem;
+    border: 1px solid #000;
+    background: #494949;
+    cursor: pointer;
+}
+.reset-btn {
+    flex: 1;
+    padding: 0.5rem;
+    border: 1px solid #000;
+    background: #721111;
+    cursor: pointer;
+}
